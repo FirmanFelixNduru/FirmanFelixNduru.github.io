@@ -1,0 +1,32 @@
+# Ignore everything by default; whitelist only files served by GitHub Pages
+*
+
+!.gitignore
+!.nojekyll
+!index.html
+!Foto_diri.jpeg
+!CV_Firman_Felix_Nduru.pdf
+!Portofolio_Firman_Felix_Nduru.pdf
+!Sertifikat_Pradita_Champions_2026.jpg
+
+!CompareBuy/
+!CompareBuy/*.jpg
+
+!Tazer/
+!Tazer/*.jpg
+
+!Cardinal-Cup-2026/
+!Cardinal-Cup-2026/web/
+!Cardinal-Cup-2026/web/*.jpg
+
+!Dokumentasi-Pesparani/
+!Dokumentasi-Pesparani/WhatsApp Image 2026-11-25 at 01.35.40.jpeg
+!Dokumentasi-Pesparani/WhatsApp Image 2026-11-25 at 01.35.41 (2).jpeg
+
+!SIRIC_(Smart_IOT_River_Cleaner)/
+!SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Image 2026-11-25 at 18.51.56.jpeg
+!SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Image 2026-11-25 at 18.51.56 (1).jpeg
+!SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Image 2026-11-25 at 18.51.56 (2).jpeg
+!SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Image 2026-11-25 at 18.51.57.jpeg
+!SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Video 2026-11-25 at 18.51.55.mp4
+!SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Video 2026-11-25 at 18.51.58.mp4
