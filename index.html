@@ -2592,7 +2592,7 @@
             Saat ini saya menempuh pendidikan S1 Informatika semester 3 di Fakultas Sains dan Teknologi, Universitas Pradita (lulusan SMA Maria Mediatrix, 2022–2025). Saya senang mengubah ide awal menjadi sesuatu yang nyata, terstruktur, dan mudah dipahami.
           </p>
           <p class="about-body">
-            Pendekatan saya selalu langsung praktik: membangun platform web full-stack <strong>CompareBuy</strong> (Next.js &amp; FastAPI), mengembangkan aplikasi Android <em>offline-first</em> <strong>Tazer</strong> (Kotlin, Jetpack Compose &amp; Gemini AI), merakit purwarupa IoT <strong>SIRIC</strong>, bertugas di Divisi Teknis <strong>Pradita Champions 2026</strong>, memimpin <strong>Ekstrakurikuler Badminton</strong>, hingga meraih <strong>Juara 2 Choir Cardinal Cup 2026</strong>.
+            Pendekatan saya selalu langsung praktik: membangun platform web full-stack <strong>CompareBuy</strong> (Next.js &amp; FastAPI), mengembangkan aplikasi Android <em>offline-first</em> <strong>Tazer</strong> (Kotlin, Jetpack Compose &amp; Gemini AI), merancang basis data &amp; QA untuk <strong>StokKu</strong> (Web Inventori UMKM), merakit purwarupa IoT <strong>SIRIC</strong>, bertugas di Divisi Teknis <strong>Pradita Champions 2026</strong>, hingga meraih <strong>Juara 2 Choir Cardinal Cup 2026</strong>.
           </p>
           <p class="about-body" style="margin-bottom: 0;">
             Prinsip yang selalu saya pegang sederhana: <em>ingin menjadi pribadi yang terus berkembang</em>, terbuka pada hal baru, dan siap berkontribusi positif di setiap tim.
@@ -2783,8 +2783,8 @@
         </div>
 
         <div class="work-filters" role="tablist" aria-label="Filter kategori karya dan prestasi">
-          <button type="button" class="work-filter-btn active" data-filter="all" aria-selected="true">Semua (6)</button>
-          <button type="button" class="work-filter-btn" data-filter="akademik" aria-selected="false">Proyek Akademik &amp; Teknologi (3)</button>
+          <button type="button" class="work-filter-btn active" data-filter="all" aria-selected="true">Semua (7)</button>
+          <button type="button" class="work-filter-btn" data-filter="akademik" aria-selected="false">Proyek Akademik &amp; Teknologi (4)</button>
           <button type="button" class="work-filter-btn" data-filter="non-akademik" aria-selected="false">Prestasi &amp; Kegiatan Non-Akademik (3)</button>
         </div>
 
@@ -2842,7 +2842,34 @@
             </div>
           </article>
 
-          <article class="project-card" data-category="akademik" data-reveal style="--delay: 180ms;">
+          <article class="project-card" data-category="akademik" data-reveal style="--delay: 160ms;">
+            <div class="project-media" onclick="openModal('stokku', this)">
+              <span class="media-chip">AKADEMIK • PEMROGRAMAN WEB (TIM)</span>
+              <span class="media-open-hint">Galeri &amp; Detail ↗</span>
+              <img src="STOKKU/stokku_login.jpg" alt="Halaman Login Aplikasi Web Inventori UMKM StokKu" />
+            </div>
+            <div class="project-content">
+              <div class="project-header-row">
+                <h3>StokKu — Inventori UMKM</h3>
+                <span class="project-num">03</span>
+              </div>
+              <p class="project-desc">
+                Tugas Akhir Pemrograman Web (tim 3 orang) untuk pencatatan inventori UMKM berbasis PHP Native &amp; MySQL dengan autentikasi, CRUD barang, dan <em>live search</em>. Peran saya: <strong>Database Designer &amp; QA/Dokumentasi</strong>.
+              </p>
+              <div class="mini-tags">
+                <span class="mini-tag">MYSQL • ERD</span>
+                <span class="mini-tag">QA &amp; DOCS</span>
+                <span class="mini-tag">PHP NATIVE</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-card primary" onclick="openModal('stokku', this)">Galeri &amp; Detail</button>
+                <a class="btn-card" href="https://stokku.freedev.app" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+                <a class="btn-card" href="https://github.com/Faridzpascal/STOKKU" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="akademik" data-reveal style="--delay: 220ms;">
             <div class="project-media" onclick="openModal('siric', this)">
               <span class="media-chip">AKADEMIK • IOT PROTOTYPE</span>
               <span class="media-open-hint">Buka Galeri ↗</span>
@@ -2851,7 +2878,7 @@
             <div class="project-content">
               <div class="project-header-row">
                 <h3>SIRIC River Cleaner</h3>
-                <span class="project-num">03</span>
+                <span class="project-num">04</span>
               </div>
               <p class="project-desc">
                 Purwarupa kapal pembersih sampah permukaan sungai berbasis Arduino, dual DC gear motor, motor driver, baterai 18650, conveyor jaring, dan ponton botol daur ulang.
@@ -2862,12 +2889,12 @@
                 <span class="mini-tag">PROTOTYPE</span>
               </div>
               <div class="project-actions">
-                <button type="button" class="btn-card primary" onclick="openModal('siric', this)">Galeri &amp; 2 Video Demo</button>
+                <button type="button" class="btn-card primary" onclick="openModal('siric', this)">Lihat Galeri Foto</button>
               </div>
             </div>
           </article>
 
-          <article class="project-card" data-category="non-akademik" data-reveal style="--delay: 250ms;">
+          <article class="project-card" data-category="non-akademik" data-reveal style="--delay: 280ms;">
             <div class="project-media" onclick="openModal('pradita', this)">
               <span class="media-chip">NON-AKADEMIK • BEM-UP COMMITTEE</span>
               <span class="media-open-hint">Lihat Sertifikat ↗</span>
@@ -2876,7 +2903,7 @@
             <div class="project-content">
               <div class="project-header-row">
                 <h3>Pradita Champions</h3>
-                <span class="project-num">04</span>
+                <span class="project-num">05</span>
               </div>
               <p class="project-desc">
                 Anggota Divisi Teknis (Technical Committee Member) pada ajang kompetisi kampus Pradita Champions 2026 oleh BEM Universitas Pradita (No. 353/BEM-UP/IX/2026).
@@ -2892,7 +2919,7 @@
             </div>
           </article>
 
-          <article class="project-card" data-category="non-akademik" data-reveal style="--delay: 320ms;">
+          <article class="project-card" data-category="non-akademik" data-reveal style="--delay: 340ms;">
             <div class="project-media" onclick="openModal('cardinal', this)">
               <span class="media-chip">NON-AKADEMIK • JUARA 2 CHOIR</span>
               <span class="media-open-hint">Lihat Foto ↗</span>
@@ -2901,7 +2928,7 @@
             <div class="project-content">
               <div class="project-header-row">
                 <h3>Cardinal Cup 2026</h3>
-                <span class="project-num">05</span>
+                <span class="project-num">06</span>
               </div>
               <p class="project-desc">
                 Meraih Juara 2 Lomba Choir pada ajang Cardinal Cup (Oktober 2026) bersama tim paduan suara Paroki Kotabumi, Gereja St. Gregorius melalui kekompakan dan disiplin latihan.
@@ -2917,7 +2944,7 @@
             </div>
           </article>
 
-          <article class="project-card" data-category="non-akademik" data-reveal style="--delay: 390ms;">
+          <article class="project-card" data-category="non-akademik" data-reveal style="--delay: 400ms;">
             <div class="project-media" onclick="openModal('fesparani', this)">
               <span class="media-chip">NON-AKADEMIK • CHOIR DELEGATION</span>
               <span class="media-open-hint">Lihat Foto ↗</span>
@@ -2926,7 +2953,7 @@
             <div class="project-content">
               <div class="project-header-row">
                 <h3>Fesparani Choir</h3>
-                <span class="project-num">06</span>
+                <span class="project-num">07</span>
               </div>
               <p class="project-desc">
                 Delegasi Matrix Choir mewakili SMA Maria Mediatrix Tangerang pada kompetisi Fesparani Tingkat SMA–SMK (MPK – Keuskupan Agung Jakarta) di SMA Tarakanita Gading Serpong.
@@ -3075,13 +3102,13 @@
                         <div class="stack-num">02 <span>/ 05</span></div>
                         <span class="stack-cat">Software &amp; IoT</span>
                       </div>
-                      <h3>CompareBuy, Tazer &amp; SIRIC</h3>
-                      <p>Membangun solusi lintas platform: web full-stack CompareBuy (Next.js, FastAPI, MCDA, 800+ tests), aplikasi Android offline-first Tazer (Kotlin, Compose, Gemini AI v2.0.3), serta purwarupa kapal IoT SIRIC berbasis Arduino.</p>
+                      <h3>CompareBuy, Tazer, StokKu &amp; SIRIC</h3>
+                      <p>Membangun dan berkolaborasi lintas platform: web full-stack CompareBuy (Next.js, FastAPI, MCDA), aplikasi Android Tazer (Kotlin, Compose, Gemini AI), web inventori UMKM StokKu (Database Designer &amp; QA), serta purwarupa IoT SIRIC.</p>
                     </div>
                     <div class="mini-tags">
                       <span class="mini-tag">CompareBuy v1.4.1</span>
                       <span class="mini-tag">Tazer v2.0.3</span>
-                      <span class="mini-tag">SIRIC IoT</span>
+                      <span class="mini-tag">StokKu &amp; SIRIC</span>
                     </div>
                   </div>
                   <div class="stack-art" aria-hidden="true">
@@ -3976,10 +4003,44 @@
             </div>
           `
         },
-        siric: {
-          title: 'SIRIC — Smart IoT River Cleaner (Foto & Video Demo)',
+        stokku: {
+          title: 'StokKu — Sistem Pencatatan Inventori UMKM (Tugas Akhir Pemrograman Web)',
           html: `
+            <div class="modal-summary">
+              <p><strong>StokKu (STOKKU)</strong> adalah aplikasi web pencatatan inventori UMKM (Tugas Akhir mata kuliah <em>IF220603 Pemrograman Web</em>, Semester 3, 2026) yang dibangun oleh tim beranggotakan 3 orang menggunakan teknologi native (PHP Native, MySQL, HTML5, CSS3, JavaScript vanilla). Peran saya pada tim ini adalah <strong>Database Designer &amp; QA/Dokumentasi</strong>.</p>
+              <ul class="modal-highlights">
+                <li><strong>Rancangan Basis Data MySQL (Peran Utama):</strong> Desain 3 tabel berelasi (<em>users, categories, products</em>) dengan <em>primary key</em> &amp; <em>foreign key</em>, penyusunan ERD, pengujian fitur live, dan dokumentasi laporan.</li>
+                <li><strong>Autentikasi Berbasis Session:</strong> Registrasi, login, proteksi halaman tanpa login, dan logout dengan hashing kata sandi (<em>password_hash</em> &amp; <em>password_verify</em>).</li>
+                <li><strong>CRUD Inventori per Akun:</strong> Tambah, edit, dan hapus barang dengan validasi sisi server, penolakan username &amp; kode barang ganda, serta modal konfirmasi hapus.</li>
+                <li><strong>Live Search &amp; 19 Kategori Rak:</strong> Pencarian instan berdasarkan kode/nama barang tanpa muat ulang halaman serta 19 data awal kategori &amp; lokasi rak.</li>
+              </ul>
+              <div class="modal-links">
+                <a class="btn-card primary" href="https://stokku.freedev.app" target="_blank" rel="noopener noreferrer">Buka Live App ↗</a>
+                <a class="btn-card" href="https://github.com/Faridzpascal/STOKKU" target="_blank" rel="noopener noreferrer">Repository GitHub Tim ↗</a>
+              </div>
+            </div>
             <div class="modal-gallery">
+              <figure>
+                <img src="STOKKU/stokku_login.jpg" alt="Halaman Login StokKu" />
+                <figcaption>Halaman Login Aplikasi Web StokKu (stokku.freedev.app)</figcaption>
+              </figure>
+              <figure>
+                <img src="STOKKU/stokku_tambah_barang.jpg" alt="Form Tambah Barang StokKu" />
+                <figcaption>Form Tambah Barang Inventori &amp; Pemilihan Kategori / Lokasi Rak</figcaption>
+              </figure>
+            </div>
+            <div class="modal-gallery single" style="margin-bottom: 0;">
+              <figure>
+                <img src="STOKKU/stokku_register.jpg" alt="Halaman Registrasi Akun StokKu" />
+                <figcaption>Halaman Registrasi Akun Pengguna Baru</figcaption>
+              </figure>
+            </div>
+          `
+        },
+        siric: {
+          title: 'SIRIC — Smart IoT River Cleaner (Galeri Foto)',
+          html: `
+            <div class="modal-gallery" style="margin-bottom: 0;">
               <figure>
                 <img src="SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Image 2026-11-25 at 18.51.56.jpeg" alt="Tampak Samping SIRIC" />
                 <figcaption>Tampak Keseluruhan Purwarupa &amp; Konveyor</figcaption>
@@ -3996,14 +4057,6 @@
                 <img src="SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Image 2026-11-25 at 18.51.57.jpeg" alt="Rangkaian Elektronika SIRIC" />
                 <figcaption>Tampak Belakang Rangkaian Elektronika &amp; Wadah Tampung</figcaption>
               </figure>
-            </div>
-            <div class="modal-videos">
-              <video controls preload="metadata">
-                <source src="SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Video 2026-11-25 at 18.51.55.mp4" type="video/mp4" />
-              </video>
-              <video controls preload="metadata">
-                <source src="SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Video 2026-11-25 at 18.51.58.mp4" type="video/mp4" />
-              </video>
             </div>
           `
         },

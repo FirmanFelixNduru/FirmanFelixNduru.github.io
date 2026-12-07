@@ -15,6 +15,9 @@
 !Tazer/
 !Tazer/*.jpg
 
+!STOKKU/
+!STOKKU/*.jpg
+
 !Cardinal-Cup-2026/
 !Cardinal-Cup-2026/web/
 !Cardinal-Cup-2026/web/*.jpg
@@ -28,5 +31,3 @@
 !SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Image 2026-11-25 at 18.51.56 (1).jpeg
 !SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Image 2026-11-25 at 18.51.56 (2).jpeg
 !SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Image 2026-11-25 at 18.51.57.jpeg
-!SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Video 2026-11-25 at 18.51.55.mp4
-!SIRIC_(Smart_IOT_River_Cleaner)/WhatsApp Video 2026-11-25 at 18.51.58.mp4
