@@ -1089,19 +1089,62 @@
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--ink-muted);
-      margin-bottom: 14px;
+      margin-bottom: 10px;
+    }
+
+    .skill-level {
+      font-family: 'Schibsted Grotesk', sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .skill-level.proficient {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(158, 62, 20, 0.28);
+    }
+
+    .skill-level.intermediate {
+      background: #E9ECEF;
+      color: var(--ink);
+      border: 1px solid var(--border-strong);
+    }
+
+    .skill-level.beginner {
+      background: var(--bg-canvas);
+      color: var(--ink-soft);
+      border: 1px solid var(--border-strong);
     }
 
     .skill-bar {
-      width: 34px;
-      height: 3px;
+      width: 100%;
+      max-width: 116px;
+      height: 4px;
       border-radius: 99px;
-      background: var(--accent-bright);
-      transition: width 0.32s var(--ease-spring);
+      background: var(--border);
+      overflow: hidden;
+      position: relative;
     }
 
-    .skill-tile:hover .skill-bar {
-      width: 64px;
+    .skill-bar > span {
+      display: block;
+      height: 100%;
+      border-radius: 99px;
+      transition: transform 0.32s var(--ease-out);
+      transform-origin: left;
+    }
+
+    .skill-bar.proficient > span { width: 90%; background: var(--accent-bright); }
+    .skill-bar.intermediate > span { width: 65%; background: var(--ink); }
+    .skill-bar.beginner > span { width: 38%; background: var(--ink-muted); }
+
+    .skill-tile:hover .skill-bar > span {
+      transform: scaleX(1.06);
     }
 
     /* ===== HOW I BUILD TIMELINE (00:24–00:25) ===== */
@@ -2621,72 +2664,80 @@
             <div class="skill-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
             </div>
-            <div class="skill-name">Python &amp; FastAPI</div>
-            <div class="skill-cat">Backend &amp; Automation</div>
-            <div class="skill-bar"></div>
+            <div class="skill-name">HTML5 &amp; CSS3</div>
+            <div class="skill-cat">Web Styling</div>
+            <span class="skill-level proficient">Proficient</span>
+            <div class="skill-bar proficient"><span></span></div>
           </div>
 
           <div class="skill-tile" data-reveal="scale" style="--delay: 60ms;">
             <div class="skill-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h3v6H9a3 3 0 0 1 0-6z"/><path d="M12 3h3a3 3 0 0 1 0 6h-3V3z"/><path d="M9 9h3v6H9a3 3 0 0 1 0-6z"/><circle cx="15" cy="12" r="3"/><path d="M9 15h3v3a3 3 0 1 1-3-3z"/></svg>
             </div>
-            <div class="skill-name">JS / TS &amp; Next.js</div>
-            <div class="skill-cat">Full-Stack Web</div>
-            <div class="skill-bar"></div>
+            <div class="skill-name">Canva, Figma &amp; CapCut</div>
+            <div class="skill-cat">Design &amp; Video</div>
+            <span class="skill-level proficient">Proficient</span>
+            <div class="skill-bar proficient"><span></span></div>
           </div>
 
           <div class="skill-tile" data-reveal="scale" style="--delay: 120ms;">
             <div class="skill-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h6"/></svg>
             </div>
-            <div class="skill-name">Kotlin &amp; Compose</div>
-            <div class="skill-cat">Android Dev</div>
-            <div class="skill-bar"></div>
+            <div class="skill-name">Office &amp; Workspace</div>
+            <div class="skill-cat">Productivity</div>
+            <span class="skill-level proficient">Proficient</span>
+            <div class="skill-bar proficient"><span></span></div>
           </div>
 
           <div class="skill-tile" data-reveal="scale" style="--delay: 180ms;">
             <div class="skill-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
             </div>
-            <div class="skill-name">PHP, SQL &amp; HTML/CSS</div>
-            <div class="skill-cat">Web &amp; Database</div>
-            <div class="skill-bar"></div>
+            <div class="skill-name">Python &amp; FastAPI</div>
+            <div class="skill-cat">Backend &amp; Automation</div>
+            <span class="skill-level intermediate">Intermediate</span>
+            <div class="skill-bar intermediate"><span></span></div>
           </div>
 
           <div class="skill-tile" data-reveal="scale" style="--delay: 240ms;">
             <div class="skill-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>
             </div>
-            <div class="skill-name">Arduino &amp; IoT</div>
-            <div class="skill-cat">Hardware</div>
-            <div class="skill-bar"></div>
+            <div class="skill-name">PHP &amp; SQL</div>
+            <div class="skill-cat">Web &amp; Database</div>
+            <span class="skill-level intermediate">Intermediate</span>
+            <div class="skill-bar intermediate"><span></span></div>
           </div>
 
           <div class="skill-tile" data-reveal="scale" style="--delay: 300ms;">
             <div class="skill-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h3v6H9a3 3 0 0 1 0-6z"/><path d="M12 3h3a3 3 0 0 1 0 6h-3V3z"/><path d="M9 9h3v6H9a3 3 0 0 1 0-6z"/><circle cx="15" cy="12" r="3"/><path d="M9 15h3v3a3 3 0 1 1-3-3z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/><path d="M11.5 3a17 17 0 0 0 0 18M12.5 3a17 17 0 0 1 0 18"/></svg>
             </div>
-            <div class="skill-name">Figma</div>
-            <div class="skill-cat">UI &amp; Layout</div>
-            <div class="skill-bar"></div>
+            <div class="skill-name">Git/GitHub &amp; CI/CD</div>
+            <div class="skill-cat">Workflow &amp; DevOps</div>
+            <span class="skill-level intermediate">Intermediate</span>
+            <div class="skill-bar intermediate"><span></span></div>
           </div>
 
           <div class="skill-tile" data-reveal="scale" style="--delay: 360ms;">
             <div class="skill-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>
             </div>
-            <div class="skill-name">Canva &amp; CapCut</div>
-            <div class="skill-cat">Design &amp; Video</div>
-            <div class="skill-bar"></div>
+            <div class="skill-name">JS / TS &amp; Next.js</div>
+            <div class="skill-cat">Frontend &amp; Workers</div>
+            <span class="skill-level beginner">Beginner</span>
+            <div class="skill-bar beginner"><span></span></div>
           </div>
 
           <div class="skill-tile" data-reveal="scale" style="--delay: 420ms;">
             <div class="skill-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/><path d="M11.5 3a17 17 0 0 0 0 18M12.5 3a17 17 0 0 1 0 18"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>
             </div>
-            <div class="skill-name">Git, CI/CD &amp; Office</div>
-            <div class="skill-cat">Workflow &amp; Tools</div>
-            <div class="skill-bar"></div>
+            <div class="skill-name">Kotlin &amp; Arduino/IoT</div>
+            <div class="skill-cat">Android &amp; Hardware</div>
+            <span class="skill-level beginner">Beginner</span>
+            <div class="skill-bar beginner"><span></span></div>
           </div>
         </div>
       </div>
